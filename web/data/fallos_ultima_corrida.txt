@@ -1,15 +1,15 @@
-Fallos de la última corrida (2026-12-06 01:17 UTC) — total: 707
+Fallos de la última corrida (2026-12-06 16:51 UTC) — total: 715
 
 Eneba                  no_encontrado      377
+    - Hogwarts Legacy [PS5]: 'Hogwarts Legacy' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Hogwarts Legacy Steam Key (PC) GLOBAL | Hogwarts Legacy (Xbox One) Xbox Live Key UNITED STATES | Hogwarts Legacy Deluxe Edition (PC) Steam Key GLOBAL | Hogwarts Legacy: Digital Deluxe Edi
     - Cyberpunk 2077 [PS5]: 'Cyberpunk 2077' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Cyberpunk 2077: Ultimate Edition (PC) GOG Key GLOBAL | Cyberpunk 2077: Ultimate Edition Xbox Live (Xbox X|S) Key UNITED STATES | Cyberpunk 2077 (Xbox One) Xbox Live Key UNITED STATES | Cyb
-    - Cyberpunk 2077 [Xbox Series]: las claves de 'Cyberpunk 2077' para Xbox Series en Eneba tienen restricción de región (solo se aceptan: global,latam)
     - Elden Ring [PS5]: 'Elden Ring' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Elden Ring (PC) Steam Key UNITED STATES | Elden Ring XBOX LIVE Key GLOBAL | Elden Ring (PC) Steam Key LATAM | Elden Ring XBOX LIVE Key UNITED STATES
-Eneba                  ritmo              128
-    - Cyberpunk 2077 [PC]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 2 s
+Eneba                  ritmo              132
+    - Starfield [Xbox Series]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 2 s
     - Starfield [PC]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 4 s
     - God of War Ragnarök [PC]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 5 s
-Eneba                  reintento          128
-    - Cyberpunk 2077 [PC]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
+Eneba                  reintento          132
+    - Starfield [Xbox Series]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
     - Starfield [PC]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
     - God of War Ragnarök [PC]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
 Metacritic             no_encontrado       36
