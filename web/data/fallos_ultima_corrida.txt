@@ -1,17 +1,17 @@
-Fallos de la última corrida (2026-12-07 20:54 UTC) — total: 654
+Fallos de la última corrida (2026-12-08 19:47 UTC) — total: 691
 
-Eneba                  no_encontrado      376
-    - Elden Ring [PS5]: 'Elden Ring' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Elden Ring (PC) Steam Key UNITED STATES | Elden Ring XBOX LIVE Key GLOBAL | Elden Ring (PC) Steam Key LATAM | Elden Ring XBOX LIVE Key UNITED STATES
-    - Cyberpunk 2077 [PS5]: 'Cyberpunk 2077' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Cyberpunk 2077: Ultimate Edition (PC) GOG Key GLOBAL | Cyberpunk 2077: Ultimate Edition Xbox Live (Xbox X|S) Key UNITED STATES | Cyberpunk 2077 (Xbox One) Xbox Live Key UNITED STATES | Cyb
+Eneba                  no_encontrado      378
     - Hogwarts Legacy [PS5]: 'Hogwarts Legacy' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Hogwarts Legacy Steam Key (PC) GLOBAL | Hogwarts Legacy (Xbox One) Xbox Live Key UNITED STATES | Hogwarts Legacy Deluxe Edition (PC) Steam Key GLOBAL | Hogwarts Legacy: Digital Deluxe Edi
-Eneba                  ritmo              102
-    - Baldur's Gate 3 [PS5]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 2 s
-    - Baldur's Gate 3 [Xbox Series]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 4 s
-    - Starfield [Xbox Series]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 5 s
-Eneba                  reintento          101
-    - Baldur's Gate 3 [PS5]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
-    - Baldur's Gate 3 [Xbox Series]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
+    - Elden Ring [PS5]: 'Elden Ring' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Elden Ring (PC) Steam Key UNITED STATES | Elden Ring XBOX LIVE Key GLOBAL | Elden Ring XBOX LIVE Key UNITED STATES | Elden Ring (PC) Steam Key LATAM
+    - Cyberpunk 2077 [PS5]: 'Cyberpunk 2077' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Cyberpunk 2077: Ultimate Edition (PC) GOG Key GLOBAL | Cyberpunk 2077: Ultimate Edition Xbox Live (Xbox X|S) Key UNITED STATES | Cyberpunk 2077 (Xbox One) Xbox Live Key UNITED STATES | Cyb
+Eneba                  ritmo              119
+    - Starfield [Xbox Series]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 2 s
+    - Starfield [PC]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 4 s
+    - God of War Ragnarök [PS5]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 5 s
+Eneba                  reintento          119
     - Starfield [Xbox Series]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
+    - Starfield [PC]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
+    - God of War Ragnarök [PS5]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
 Metacritic             no_encontrado       36
     - Horizon Forbidden West [PC]: la página es de PlayStation 5/PlayStation 4, no de PC
     - Ghost of Tsushima [PC]: la página es de PlayStation 4, no de PC
@@ -23,5 +23,5 @@ HowLongToBeat          no_encontrado       36
 Steam                  no_encontrado        2
     - Alan Wake 2 [PC]: ningún resultado de Steam coincide con 'Alan Wake 2' (se evaluaron 1)
     - F1 24 [PC]: el juego no tiene precio en Steam (gratis, no lanzado o retirado)
-Eneba                  bloqueo              1
-    - Resident Evil 3 [PS4]: HTTP 429: demasiadas solicitudes (tras 4 intentos)
+Metacritic             reintento            1
+    - Microsoft Flight Simulator [Xbox Series]: intento 1/4 falló (timeout de 15s), espera 1.1s
