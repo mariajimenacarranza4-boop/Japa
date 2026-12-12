@@ -1,17 +1,17 @@
-Fallos de la última corrida (2026-12-11 00:06 UTC) — total: 719
+Fallos de la última corrida (2026-12-12 00:47 UTC) — total: 715
 
-Eneba                  no_encontrado      379
-    - Baldur's Gate 3 [PS5]: 'Baldur's Gate 3' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Baldur's Gate 3 (Xbox Series X|S) Xbox Live Key  UNITED STATES | Baldur's Gate 3 (PC) GOG Key GLOBAL | Baldur's Gate 3 - Digital Deluxe Edition (Xbox Series X|S) Xbox Live Key GLOBAL | Ba
+Eneba                  no_encontrado      381
+    - Cyberpunk 2077 [PS5]: 'Cyberpunk 2077' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Cyberpunk 2077: Ultimate Edition (PC) GOG Key GLOBAL | Cyberpunk 2077: Ultimate Edition Xbox Live (Xbox X|S) Key UNITED STATES | Cyberpunk 2077 (Xbox One) Xbox Live Key UNITED STATES | Cyb
     - Hogwarts Legacy [PS5]: 'Hogwarts Legacy' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Hogwarts Legacy Steam Key (PC) GLOBAL | Hogwarts Legacy Deluxe Edition (PC) Steam Key GLOBAL | Hogwarts Legacy (Xbox One) Xbox Live Key UNITED STATES | Hogwarts Legacy: Digital Deluxe Edi
-    - Hogwarts Legacy [PC]: los precios de Eneba para 'Hogwarts Legacy' (3.75 USD) son anómalos frente al sugerido del REPO (69.99 USD), se descartan
-Eneba                  ritmo              132
-    - Elden Ring [PS5]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 2 s
-    - Starfield [Xbox Series]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 4 s
-    - Starfield [PC]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 5 s
-Eneba                  reintento          132
-    - Elden Ring [PS5]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
+    - Hogwarts Legacy [PC]: los precios de Eneba para 'Hogwarts Legacy' (3.73 USD) son anómalos frente al sugerido del REPO (69.99 USD), se descartan
+Eneba                  ritmo              129
+    - Starfield [Xbox Series]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 2 s
+    - Starfield [PC]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 4 s
+    - God of War Ragnarök [PC]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 5 s
+Eneba                  reintento          129
     - Starfield [Xbox Series]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
     - Starfield [PC]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
+    - God of War Ragnarök [PC]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
 Metacritic             no_encontrado       36
     - Horizon Forbidden West [PC]: la página es de PlayStation 5/PlayStation 4, no de PC
     - Ghost of Tsushima [PC]: la página es de PlayStation 4, no de PC
