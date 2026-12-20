@@ -1,5 +1,17 @@
 [
  {
+  "fecha": "2026-12-20T22:48:19+00:00",
+  "evento": "schedule",
+  "modo": "real",
+  "resultado": "publicada",
+  "juegos": 249,
+  "con_precio": 249,
+  "duracion_seg": 3820.0,
+  "run_id": "50683971756",
+  "run_url": "https://github.com/mariajimenacarranza4-boop/Japa/actions/runs/50683971756",
+  "errores": []
+ },
+ {
   "fecha": "2026-12-20T13:38:54+00:00",
   "evento": "schedule",
   "modo": "real",
