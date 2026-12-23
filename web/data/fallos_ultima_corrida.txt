@@ -1,17 +1,17 @@
-Fallos de la última corrida (2026-12-23 00:22 UTC) — total: 729
+Fallos de la última corrida (2026-12-23 15:03 UTC) — total: 723
 
-Eneba                  no_encontrado      382
+Eneba                  no_encontrado      383
+    - Hogwarts Legacy [PS5]: 'Hogwarts Legacy' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Hogwarts Legacy Steam Key (PC) GLOBAL | Hogwarts Legacy Deluxe Edition (PC) Steam Key GLOBAL | Hogwarts Legacy: Digital Deluxe Edition XBOX LIVE Key UNITED STATES | Hogwarts Legacy (Xbox 
     - Elden Ring [PS5]: 'Elden Ring' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Elden Ring (PC) Steam Key UNITED STATES | Elden Ring XBOX LIVE Key UNITED STATES | Elden Ring (PC) Steam Key EUROPE | Elden Ring (PC) Steam Key LATAM
-    - Hogwarts Legacy [PC]: los precios de Eneba para 'Hogwarts Legacy' (4.2 USD) son anómalos frente al sugerido del REPO (69.99 USD), se descartan
-    - Hogwarts Legacy [PS5]: 'Hogwarts Legacy' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Hogwarts Legacy Steam Key (PC) GLOBAL | Hogwarts Legacy Deluxe Edition (PC) Steam Key GLOBAL | Hogwarts Legacy (Xbox One) Xbox Live Key UNITED STATES | Hogwarts Legacy: Digital Deluxe Edi
-Eneba                  reintento          136
-    - Cyberpunk 2077 [Xbox Series]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
-    - Elden Ring [Xbox Series]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
-    - Starfield [Xbox Series]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
-Eneba                  ritmo              129
-    - Cyberpunk 2077 [Xbox Series]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 2 s
-    - Elden Ring [Xbox Series]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 4 s
-    - Starfield [Xbox Series]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 5 s
+    - Cyberpunk 2077 [PS5]: 'Cyberpunk 2077' aparece en Eneba pero no se pudo confirmar una clave para PS5 (no se adivina). Títulos vistos: Cyberpunk 2077: Ultimate Edition Xbox Live (Xbox X|S) Key UNITED STATES | Cyberpunk 2077: Ultimate Edition (PC) GOG Key GLOBAL | Cyberpunk 2077 XBOX LIVE Key UNITED STATES | Cyberpunk 2077
+Eneba                  ritmo              132
+    - Baldur's Gate 3 [PC]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 2 s
+    - Starfield [PC]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 4 s
+    - God of War Ragnarök [PS5]: www.eneba.com pidió ir más lento (HTTP 429): pausa mínima entre solicitudes ahora 5 s
+Eneba                  reintento          132
+    - Baldur's Gate 3 [PC]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
+    - Starfield [PC]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
+    - God of War Ragnarök [PS5]: intento 1/4 falló (HTTP 429: demasiadas solicitudes), espera 5.0s
 Metacritic             no_encontrado       36
     - Horizon Forbidden West [PC]: la página es de PlayStation 5/PlayStation 4, no de PC
     - Ghost of Tsushima [PC]: la página es de PlayStation 4, no de PC
@@ -20,13 +20,9 @@ HowLongToBeat          no_encontrado       36
     - Pokémon Scarlet [Switch]: el hltb_id 104683 es 'Pokémon Scarlet and Violet', no 'Pokémon Scarlet' (revise el REPO)
     - Pokémon Violet [Switch]: el hltb_id 104683 es 'Pokémon Scarlet and Violet', no 'Pokémon Violet' (revise el REPO)
     - Paper Mario: The Thousand-Year Door [Switch]: 'Paper Mario: The Thousand-Year Door' no tiene hltb_id en el REPO. HLTB prohíbe /api en su robots.txt, así que solo se lee /game/ID: abra howlongtobeat.com, busque el juego y copie el número de su URL a la columna hltb_id (o use --hltb-id en 'probar').
-Steam                  no_encontrado        7
+Steam                  no_encontrado        3
     - Alan Wake 2 [PC]: ningún resultado de Steam coincide con 'Alan Wake 2' (se evaluaron 1)
-    - Hi-Fi Rush [PC]: ningún resultado de Steam coincide con 'Hi-Fi Rush' (se evaluaron 6)
-    - Subnautica [PC]: ningún resultado de Steam coincide con 'Subnautica' (se evaluaron 2)
-Eneba                  timeout              1
-    - Helldivers 2 [PS5]: timeout de 15s (tras 4 intentos)
-Metacritic             reintento            1
-    - The Legend of Zelda: Tears of the Kingdom [Switch]: intento 1/4 falló (error de conexión: Error while copying content to a stream.), espera 1.0s
+    - BioShock Infinite [PC]: ningún resultado de Steam coincide con 'BioShock Infinite' (se evaluaron 1)
+    - F1 24 [PC]: el juego no tiene precio en Steam (gratis, no lanzado o retirado)
 Nintendo eShop         no_encontrado        1
     - BioShock Infinite [Switch]: ningún resultado de Nintendo eShop coincide con 'BioShock Infinite: The Complete Edition' para Switch (se evaluaron 20)
